@@ -1,5 +1,5 @@
 [Versión 0.7.2]: #
-# cuentaAtras - Cuentra atrás digital por CLI
+# cuentaAtras - Cuenta atrás digital por CLI
 
 Es una cuenta atras CLI que al llegar a 0 empieza a contar hacia adelante para ver cuanto tiempo te has pasado.
 
@@ -26,6 +26,7 @@ No tiene dependencias
 ### Sistemas operativos compatibles
 Probado en:
 - Debian
+- Fedora
 
 ---
 ## Uso
