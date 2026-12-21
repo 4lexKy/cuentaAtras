@@ -7,7 +7,7 @@ Es una cuenta atrás CLI que al llegar a 0 empieza a contar hacia adelante para 
 ## Estado del proyecto
 Estructura del la cuenta atrás funcional
 
-Actualmente TIEMPO IMPRECISO, se ha usado sleep para el desarrollo de la estructura del reloj en terminal.
+Actualmente TIEMPO IMPRECISO, se ha usado sleep para el desarrollo de la estructura del reloj en terminal. En próximas mejoras se vinculará el tiempo al del sistema.
 
 ### Ficheros
 - cuentaAtras: fichero del código principal
