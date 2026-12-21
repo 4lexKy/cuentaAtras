@@ -1,7 +1,7 @@
 [Versión 0.7.2]: #
 # cuentaAtras - Cuenta atrás digital por CLI
 
-Es una cuenta atras CLI que al llegar a 0 empieza a contar hacia adelante para ver cuanto tiempo te has pasado.
+Es una cuenta atrás CLI que al llegar a 0 empieza a contar hacia adelante para ver cuanto tiempo te has pasado.
 
 ---
 ## Estado del proyecto
@@ -10,7 +10,7 @@ Estructura del la cuenta atrás funcional
 Actualmente TIEMPO IMPRECISO, se ha usado sleep para el desarrollo de la estructura del reloj en terminal.
 
 ### Ficheros
-- cuentaAtras: fichero del codigo principal
+- cuentaAtras: fichero del código principal
 - LICENSE: contenido de la licencia
 - README.md: información del proyecto
 - .gitignore: define elementos a ignorar
